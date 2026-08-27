@@ -375,28 +375,17 @@ h3 {
 
 .hero-visual {
   position: relative;
-  min-height: 690px;
+  min-height: 640px;
   display: grid;
   place-items: center;
 }
 
-.hero-shot {
+.hero-campaign {
   position: relative;
   z-index: 2;
-  width: min(100%, 430px);
-  border-radius: 28px;
-  box-shadow: 0 50px 90px rgba(0, 0, 0, 0.58);
-}
-
-.hero-logo {
-  position: absolute;
-  z-index: 3;
-  width: clamp(88px, 10vw, 132px);
-  right: -1rem;
-  bottom: 9%;
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  border-radius: 27%;
-  box-shadow: 0 24px 54px rgba(0, 0, 0, 0.55);
+  width: min(100%, 460px);
+  border-radius: 26px;
+  box-shadow: 0 50px 90px rgba(0, 0, 0, 0.5);
 }
 
 .hero-glow {
@@ -532,6 +521,59 @@ h3 {
 .gallery-card img {
   width: min(100%, 470px);
   border-radius: 18px;
+}
+
+.campaign-card {
+  padding: 0;
+  grid-template-rows: auto auto;
+  align-content: start;
+  background: #030814;
+}
+
+.campaign-card img {
+  width: 100%;
+  border-radius: 0;
+}
+
+.campaign-card figcaption {
+  padding: 1rem 1.25rem 1.15rem;
+  color: var(--muted);
+  border-top: 1px solid var(--line);
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.personalization-panel {
+  padding: clamp(2rem, 5vw, 4.4rem);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-xl);
+  background:
+    radial-gradient(circle at 8% 100%, rgba(72, 200, 240, 0.14), transparent 26rem),
+    radial-gradient(circle at 92% 0%, rgba(255, 122, 50, 0.12), transparent 24rem),
+    var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.personalization-panel .section-heading {
+  margin-bottom: 2rem;
+}
+
+.personalization-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.personalization-grid article {
+  padding: clamp(1.3rem, 3vw, 2rem);
+  border: 1px solid rgba(124, 183, 221, 0.18);
+  border-radius: var(--radius-lg);
+  background: rgba(255, 255, 255, 0.035);
+}
+
+.personalization-grid p {
+  margin: 0;
+  color: var(--muted);
 }
 
 .trust-panel,
@@ -944,19 +986,15 @@ footer {
     min-height: 0;
   }
 
-  .hero-shot {
+  .hero-campaign {
     width: min(100%, 440px);
-  }
-
-  .hero-logo {
-    right: -0.3rem;
-    bottom: 7%;
   }
 
   .feature-grid,
   .gallery-grid,
   .source-grid,
   .two-column,
+  .personalization-grid,
   .upcoming-list {
     grid-template-columns: 1fr;
   }
@@ -1018,6 +1056,7 @@ footer {
 
   .trust-panel,
   .upcoming-panel,
+  .personalization-panel,
   .privacy-panel,
   .availability-panel {
     padding: 1.5rem;
