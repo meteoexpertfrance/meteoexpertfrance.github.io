@@ -29,9 +29,10 @@
   <main id="contenu">
     <div class="content">
       <article>
-        <p class="meta">Politique de confidentialité · Mise à jour le 14 septembre 2026</p>
+        <p class="meta">Politique de confidentialité · Mise à jour le 5 décembre 2026</p>
         <h1>Comment MétéoClair utilise et protège vos données</h1>
         <p class="lead">MétéoClair ne demande pas de compte et n’intègre ni publicité, ni mesure d’audience tierce, ni suivi inter-apps.</p>
+        <p>Les règles communes et les pratiques documentées pour les versions antérieures figurent ci-dessous. La <a href="#version-145">section 1.4.5</a> décrit les changements qui s’appliquent uniquement si vous utilisez cette version, actuellement en préparation sur l’App Store.</p>
       </article>
       <section>
         <h2>Responsable du traitement</h2>
@@ -55,33 +56,41 @@
       </section>
       <section>
         <h2>Open-Meteo</h2>
-        <p>MétéoClair interroge directement Open-Meteo pour les données de pollen CAMS et, lorsque cela est nécessaire, pour l’altitude terrain d’un lieu choisi.</p>
-        <p>Lorsque le pollen est demandé pour la position de l’appareil, les coordonnées sont réduites à environ 0,1 degré avant leur transmission. Pour certains lieux recherchés ou favoris choisis manuellement, une précision supérieure peut être transmise lorsque le service demandé l’exige.</p>
+        <p>MétéoClair interroge directement Open-Meteo pour les données de pollen CAMS. Dans les versions antérieures à la 1.4.5 qui font appel à ce service pour l’altitude du terrain, une requête d’altitude peut aussi être envoyée.</p>
+        <p>Dans les versions antérieures documentées, les coordonnées de la position de l’appareil sont réduites à environ 0,1 degré avant envoi pour le pollen. Pour certains lieux recherchés ou favoris, les versions antérieures peuvent transmettre une précision supérieure lorsque le service demandé l’exige. Voir la section 1.4.5 pour le traitement applicable à cette version.</p>
         <p>Open-Meteo a confirmé que ses journaux techniques peuvent contenir l’adresse IP et les coordonnées géographiques d’une requête, et que ces éléments peuvent y rester associés. L’adresse IP n’est pas anonymisée, tronquée, hachée, supprimée ou techniquement séparée des coordonnées avant la conservation. Les journaux individuels peuvent être conservés jusqu’à 90 jours pour la maintenance du service, la prévention des abus et le diagnostic technique.</p>
         <p>Selon la réponse écrite du fournisseur, ces journaux ne sont associés ni à un compte ou à une identité connue, ni à un identifiant d’appareil ou à un profil publicitaire. Ils ne sont pas utilisés pour le tracking, ne quittent pas le serveur individuel concerné et leur accès est limité au personnel technique OpenMeteo autorisé.</p>
       </section>
       <section>
         <h2>Atmo France / AASQA</h2>
-        <p>MétéoClair utilise le service open data HTTPS d’Atmo France pour obtenir l’indice ATMO. Une zone géographique, appelée BBOX, est construite autour du lieu demandé et transmise au service WFS. Cette zone peut être suffisamment précise pour représenter le secteur du lieu choisi.</p>
+        <p>MétéoClair utilise le service open data HTTPS d’Atmo France pour obtenir l’indice ATMO. Dans les versions antérieures documentées, une zone géographique, appelée BBOX, peut être transmise au service WFS pour représenter le secteur du lieu choisi.</p>
         <p>La politique générale d’Atmo France mentionne des journaux techniques pouvant être conservés jusqu’à six mois. À ce jour, il n’est pas confirmé que les journaux du service WFS conservent la BBOX ou les paramètres complets de la requête, ni pendant combien de temps. MétéoClair a demandé cette clarification à Atmo France.</p>
       </section>
       <section>
         <h2>Destinataires des données</h2>
-        <p>Selon la fonctionnalité utilisée, les informations nécessaires au service peuvent être transmises directement aux services ou fournisseurs utilisés par l’application : Apple pour WeatherKit et MapKit, Open-Meteo pour le pollen et certaines données d’altitude, et Atmo France / AASQA pour l’indice ATMO.</p>
+        <p>Selon la fonctionnalité utilisée, les informations nécessaires au service peuvent être transmises directement aux services ou fournisseurs utilisés par l’application : Apple pour WeatherKit et MapKit, Open-Meteo pour le pollen et, dans les versions antérieures qui utilisent ce service, certaines données d’altitude, et Atmo France / AASQA pour l’indice ATMO.</p>
         <p>MétéoClair ne dispose pas de serveur applicatif intermédiaire recevant ces données.</p>
         <p>Ces services appliquent leurs propres politiques de confidentialité et d’hébergement : <a href="https://www.apple.com/fr/legal/privacy/fr-ww/">Apple</a>, <a href="https://open-meteo.com/en/terms">Open-Meteo</a> et <a href="https://www.atmo-france.org/article/politique-de-confidentialite">Atmo France</a>. Les informations disponibles ne permettent pas de décrire de manière exhaustive tous les transferts internationaux éventuellement réalisés par ces fournisseurs.</p>
       </section>
       <section>
         <h2>Stockage local</h2>
         <p>Les préférences et favoris restent sur vos appareils jusqu’à leur modification, leur effacement ou la désinstallation. Ils peuvent être inclus dans les mécanismes de sauvegarde système d’Apple.</p>
-        <p>Les caches recréables sont conservés pendant une durée limitée : jusqu’à sept jours pour la météo et l’historique, 48 heures pour l’indice ATMO, 24 heures pour le pollen et 30 jours pour l’altitude terrain. Ces caches sont exclus des sauvegardes.</p>
-        <p>Dans la version publique 1.2.4 (88), la dernière localisation météo utilisée par l’iPhone peut rester enregistrée localement jusqu’à son remplacement, l’effacement des données ou la désinstallation. Aucun historique de déplacements n’est constitué.</p>
+        <p>Les caches recréables sont exclus des sauvegardes. Pour les versions antérieures documentées, les durées de référence sont de sept jours pour la météo et l’historique, 48 heures pour l’indice ATMO, 24 heures pour le pollen et 30 jours pour l’altitude terrain, lorsque ce cache s’applique. Les précisions de la section 1.4.5 s’appliquent à cette version.</p>
+        <p>Dans la version antérieure 1.2.4 (88), la dernière localisation météo utilisée par l’iPhone peut rester enregistrée localement jusqu’à son remplacement, l’effacement des données ou la désinstallation. Aucun historique de déplacements n’est constitué.</p>
       </section>
       <section>
         <h2>Apple Watch, widgets et complications</h2>
-        <p>Lorsque le mode de lieu automatique est utilisé sur l’Apple Watch, celle-ci peut obtenir ponctuellement une position et la transmettre à l’iPhone par WatchConnectivity. L’iPhone reste le seul appareil qui demande les données météo aux fournisseurs.</p>
-        <p>Dans la version publique 1.2.4 (88), le dernier échantillon de localisation Watch est enregistré localement ; il est utilisé pendant une fenêtre de 15 minutes mais peut rester présent jusqu’à son remplacement, l’effacement des données ou la désinstallation.</p>
-        <p>Les widgets, l’Apple Watch et les complications lisent un aperçu météo partagé localement entre vos appareils. Ils n’introduisent pas de fournisseur Internet indépendant.</p>
+        <p>Lorsque le mode de lieu automatique est utilisé sur l’Apple Watch, celle-ci peut obtenir ponctuellement une position et la transmettre à l’iPhone par WatchConnectivity. Dans la version publique 1.4.4, la montre utilise les données météo transmises par l’iPhone. Voir la section 1.4.5 pour l’actualisation indépendante.</p>
+        <p>Dans la version antérieure 1.2.4 (88), le dernier échantillon de localisation Watch est enregistré localement ; il est utilisé pendant une fenêtre de 15 minutes mais peut rester présent jusqu’à son remplacement, l’effacement des données ou la désinstallation.</p>
+        <p>Les widgets, l’Apple Watch et les complications lisent un aperçu météo partagé localement entre vos appareils. Dans la 1.4.5, l’app Watch peut aussi interroger directement WeatherKit ; les complications continuent de lire les données enregistrées localement.</p>
+      </section>
+      <section id="version-145">
+        <h2>Ce qui change dans la version 1.4.5</h2>
+        <p>Cette section s’applique à la 1.4.5 uniquement. Elle ne modifie pas les pratiques applicables à votre installation de la 1.4.4.</p>
+        <p><strong>Pollen.</strong> Pour demander des prévisions CAMS à Open-Meteo, MétéoClair arrondit la latitude et la longitude à une grille de 0,1 degré, qu’il s’agisse de votre position, d’une ville recherchée ou d’un favori. L’app n’ajoute pas d’identifiant utilisateur à la requête. Open-Meteo indique que l’adresse IP et ces coordonnées peuvent être associées dans ses journaux techniques jusqu’à 90 jours, sans suivi publicitaire. Les données de pollen mises en cache ne sont plus réutilisées par l’app après 24 heures ; ce délai n’est pas une garantie de suppression immédiate du fichier ni des journaux du fournisseur.</p>
+        <p><strong>Altitude.</strong> L’altitude des centres vérifiés est lue dans un catalogue intégré à l’app. Elle représente le centre de référence, pas une adresse précise. Pour votre position actuelle, si vous avez autorisé la localisation et que la mesure est exploitable, l’app peut afficher l’altitude mesurée par votre appareil. La 1.4.5 n’interroge pas Open-Meteo pour l’altitude.</p>
+        <p><strong>Qualité de l’air.</strong> Dans les territoires couverts, le service ATMO reçoit un code de commune vérifié lorsqu’il est disponible, ou une zone approximative centrée sur une grille de 0,1 degré. L’app ne transmet pas votre position exacte à ce service.</p>
+        <p><strong>Apple Watch.</strong> Lorsque la montre dispose d’une connexion à Internet, l’app peut interroger Apple WeatherKit pour le lieu demandé sans avoir besoin de l’iPhone à portée. Sans connexion, elle peut afficher les données enregistrées en les distinguant des données à jour.</p>
       </section>
       <section>
         <h2>Publicité, analytics et tracking</h2>
