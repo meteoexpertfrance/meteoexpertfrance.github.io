@@ -29,10 +29,10 @@
   <main id="contenu">
     <div class="content">
       <article>
-        <p class="meta">Politique de confidentialité · Mise à jour le 5 décembre 2026</p>
+        <p class="meta">Politique de confidentialité · Mise à jour le 21 décembre 2026</p>
         <h1>Comment MétéoClair utilise et protège vos données</h1>
         <p class="lead">MétéoClair ne demande pas de compte et n’intègre ni publicité, ni mesure d’audience tierce, ni suivi inter-apps.</p>
-        <p>Les règles communes et les pratiques documentées pour les versions antérieures figurent ci-dessous. La <a href="#version-145">section 1.4.5</a> décrit les changements qui s’appliquent uniquement si vous utilisez cette version, actuellement en préparation sur l’App Store.</p>
+        <p>Les règles communes et les pratiques documentées pour les versions antérieures figurent ci-dessous. Consultez la <a href="#version-148">section 1.4.8</a> pour le suivi facultatif de position, l’altitude et les widgets de cette version. La <a href="#version-145">section 1.4.5</a> conserve les précisions historiques applicables à cette version.</p>
       </article>
       <section>
         <h2>Responsable du traitement</h2>
@@ -40,7 +40,7 @@
       </section>
       <section>
         <h2>Localisation facultative</h2>
-        <p>Avec votre accord, MétéoClair peut utiliser votre localisation uniquement pendant l’usage de l’application afin de fournir la météo et les informations environnementales du lieu demandé. L’application ne demande pas d’accès permanent à la localisation.</p>
+        <p>Avec votre accord, MétéoClair peut utiliser votre localisation pour fournir la météo et les informations environnementales du lieu demandé. Les modalités de suivi de position varient selon votre version. Depuis la version 1.4.8, le suivi « Ma position » peut fonctionner même lorsque l’iPhone est verrouillé ; il reste facultatif et peut être arrêté à tout moment. Voir <a href="#version-148">les précisions sur la version 1.4.8</a>.</p>
         <p>Vous pouvez aussi rechercher un lieu ou choisir un favori sans utiliser votre position actuelle. Vous pouvez refuser ou retirer l’autorisation de localisation dans les Réglages iOS.</p>
       </section>
       <section>
@@ -57,7 +57,7 @@
       <section>
         <h2>Open-Meteo</h2>
         <p>MétéoClair interroge directement Open-Meteo pour les données de pollen CAMS. Dans les versions antérieures à la 1.4.5 qui font appel à ce service pour l’altitude du terrain, une requête d’altitude peut aussi être envoyée.</p>
-        <p>Dans les versions antérieures documentées, les coordonnées de la position de l’appareil sont réduites à environ 0,1 degré avant envoi pour le pollen. Pour certains lieux recherchés ou favoris, les versions antérieures peuvent transmettre une précision supérieure lorsque le service demandé l’exige. Voir la section 1.4.5 pour le traitement applicable à cette version.</p>
+        <p>Dans les versions antérieures documentées, les coordonnées de la position de l’appareil sont réduites à environ 0,1 degré avant envoi pour le pollen. Pour certains lieux recherchés ou favoris, les versions antérieures peuvent transmettre une précision supérieure lorsque le service demandé l’exige. Voir les sections <a href="#version-145">1.4.5</a> et <a href="#version-148">1.4.8</a> pour les traitements applicables à ces versions.</p>
         <p>Open-Meteo a confirmé que ses journaux techniques peuvent contenir l’adresse IP et les coordonnées géographiques d’une requête, et que ces éléments peuvent y rester associés. L’adresse IP n’est pas anonymisée, tronquée, hachée, supprimée ou techniquement séparée des coordonnées avant la conservation. Les journaux individuels peuvent être conservés jusqu’à 90 jours pour la maintenance du service, la prévention des abus et le diagnostic technique.</p>
         <p>Selon la réponse écrite du fournisseur, ces journaux ne sont associés ni à un compte ou à une identité connue, ni à un identifiant d’appareil ou à un profil publicitaire. Ils ne sont pas utilisés pour le tracking, ne quittent pas le serveur individuel concerné et leur accès est limité au personnel technique OpenMeteo autorisé.</p>
       </section>
@@ -80,7 +80,7 @@
       </section>
       <section>
         <h2>Apple Watch, widgets et complications</h2>
-        <p>Lorsque le mode de lieu automatique est utilisé sur l’Apple Watch, celle-ci peut obtenir ponctuellement une position et la transmettre à l’iPhone par WatchConnectivity. Dans la version publique 1.4.4, la montre utilise les données météo transmises par l’iPhone. Voir la section 1.4.5 pour l’actualisation indépendante.</p>
+        <p>Lorsque le mode de lieu automatique est utilisé sur l’Apple Watch, celle-ci peut obtenir ponctuellement une position et la transmettre à l’iPhone par WatchConnectivity. Dans l’ancienne version 1.4.4, la montre utilise les données météo transmises par l’iPhone. Voir la section 1.4.5 pour l’actualisation indépendante.</p>
         <p>Dans la version antérieure 1.2.4 (88), le dernier échantillon de localisation Watch est enregistré localement ; il est utilisé pendant une fenêtre de 15 minutes mais peut rester présent jusqu’à son remplacement, l’effacement des données ou la désinstallation.</p>
         <p>Les widgets, l’Apple Watch et les complications lisent un aperçu météo partagé localement entre vos appareils. Dans la 1.4.5, l’app Watch peut aussi interroger directement WeatherKit ; les complications continuent de lire les données enregistrées localement.</p>
       </section>
@@ -91,6 +91,15 @@
         <p><strong>Altitude.</strong> L’altitude des centres vérifiés est lue dans un catalogue intégré à l’app. Elle représente le centre de référence, pas une adresse précise. Pour votre position actuelle, si vous avez autorisé la localisation et que la mesure est exploitable, l’app peut afficher l’altitude mesurée par votre appareil. La 1.4.5 n’interroge pas Open-Meteo pour l’altitude.</p>
         <p><strong>Qualité de l’air.</strong> Dans les territoires couverts, le service ATMO reçoit un code de commune vérifié lorsqu’il est disponible, ou une zone approximative centrée sur une grille de 0,1 degré. L’app ne transmet pas votre position exacte à ce service.</p>
         <p><strong>Apple Watch.</strong> Lorsque la montre dispose d’une connexion à Internet, l’app peut interroger Apple WeatherKit pour le lieu demandé sans avoir besoin de l’iPhone à portée. Sans connexion, elle peut afficher les données enregistrées en les distinguant des données à jour.</p>
+      </section>
+      <section id="version-148">
+        <h2>Précisions pour la version 1.4.8</h2>
+        <p>Cette section décrit le fonctionnement de la version 1.4.8. Elle ne modifie pas les autorisations ni les pratiques des versions antérieures installées sur vos appareils.</p>
+        <p><strong>Suivi de position facultatif.</strong> Lorsque vous activez « Ma position » (suivi de position), MétéoClair peut recevoir des mises à jour de localisation, y compris lorsque l’iPhone est verrouillé, afin d’actualiser la météo de votre secteur lors de vos déplacements. Sur les appareils compatibles, le suivi optimisé peut utiliser l’autorisation iOS « Toujours » uniquement si vous choisissez explicitement cette option. Vous pouvez conserver votre autorisation actuelle, sélectionner une ville fixe, désactiver le suivi ou retirer l’autorisation dans les Réglages iOS. Choisir une ville fixe ou désactiver le suivi arrête ce service de suivi de position.</p>
+        <p><strong>Altitudes.</strong> Le catalogue d’altitudes intégré des centres de communes n’est plus fourni avec l’application. En mode « Ma position », l’altitude est affichée lorsqu’une mesure de l’appareil suffisamment précise et exploitable est disponible. Si aucune mesure valable n’est disponible, l’altitude peut être indiquée comme indisponible. Ce traitement utilise les données disponibles localement et ne déclenche pas de requête de coordonnées supplémentaire vers un service d’altitude.</p>
+        <p><strong>Services météo et environnement.</strong> Les coordonnées nécessaires à la météo et au géocodage peuvent être transmises à Apple WeatherKit et Apple Plans. Pour le pollen Open-Meteo/CAMS, les coordonnées sont arrondies à une grille de 0,1° pour tous les lieux ; le service ATMO reçoit une zone centrée sur cette grille ou un code de commune vérifié. Les règles de conservation et les limites relatives aux journaux techniques des fournisseurs décrites plus haut restent applicables. Aucun identifiant utilisateur n’est ajouté aux requêtes de pollen.</p>
+        <p><strong>Apple Watch et widgets.</strong> Le widget iPhone et les complications lisent un aperçu météo partagé localement ; les données du lieu sélectionné sont synchronisées entre l’iPhone et l’Apple Watch. La montre peut obtenir la météo du lieu demandé via WeatherKit lorsqu’elle dispose de sa propre connexion. Le nouveau widget utilise les données météo déjà disponibles ; il ne demande pas d’autorisation de localisation supplémentaire. Le suivi facultatif ne crée pas de nouveau fournisseur de données ni de finalité publicitaire.</p>
+        <p>Les préférences et favoris peuvent être inclus dans les sauvegardes iOS ; les caches recréables sont exclus des sauvegardes. Vous pouvez effacer les données locales dans l’application et gérer vos autorisations dans les Réglages iOS. L’app ne contient ni compte, ni publicité, ni SDK de suivi.</p>
       </section>
       <section>
         <h2>Publicité, analytics et tracking</h2>
