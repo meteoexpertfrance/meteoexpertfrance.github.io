@@ -29,7 +29,7 @@
   <main id="contenu">
     <div class="content">
       <article>
-        <p class="meta">Sources techniques · Mise à jour le 25 juillet 2026</p>
+        <p class="meta">Sources techniques · Mise à jour le 21 décembre 2026</p>
         <h1>Des informations clairement attribuées</h1>
         <p class="lead">MétéoClair assemble plusieurs sources afin de présenter des informations météo compréhensibles. Une source indisponible n’est jamais remplacée par une valeur inventée.</p>
       </article>
@@ -46,8 +46,13 @@
         <p>L’indice ATMO communal provient des données ouvertes officielles d’Atmo France et des Associations agréées de surveillance de la qualité de l’air (AASQA), selon disponibilité.</p>
       </section>
       <section>
-        <h2>Pollen et altitude</h2>
-        <p>Les prévisions de pollen utilisent Open-Meteo et les données CAMS associées, selon disponibilité et saison. L’altitude terrain utilise également le service Open-Meteo lorsqu’elle ne peut pas être déterminée localement.</p>
+        <h2>Pollen</h2>
+        <p>Les prévisions de pollen utilisent Open-Meteo et les données CAMS associées, selon disponibilité et saison.</p>
+      </section>
+      <section>
+        <h2>Altitude</h2>
+        <p>Dans les versions antérieures à la 1.4.5 qui utilisaient ce service, l’altitude du terrain pouvait être obtenue via Open-Meteo. À partir de la 1.4.5, l’application n’interroge plus ce service pour l’altitude. Certaines versions antérieures à la 1.4.8 intégraient un catalogue de centres de communes vérifiés.</p>
+        <p>Pour la version 1.4.8, le catalogue n’est plus fourni. En mode « Ma position », l’altitude provient d’une mesure fiable de l’appareil, lorsqu’elle est disponible. Aucune requête supplémentaire n’est envoyée à un service d’altitude. Voir la <a href="confidentialite.html#version-148">politique de confidentialité de la version 1.4.8</a>.</p>
       </section>
       <section>
         <h2>Limites</h2>
