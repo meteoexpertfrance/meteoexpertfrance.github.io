@@ -606,6 +606,10 @@ h3 {
   max-width: 16rem;
 }
 
+.widget-figure-medium {
+  max-width: 42rem;
+}
+
 .widget-figure img {
   width: 100%;
   border-radius: var(--radius-lg);
