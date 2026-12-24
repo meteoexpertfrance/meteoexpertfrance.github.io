@@ -576,6 +576,47 @@ h3 {
   color: var(--muted);
 }
 
+.widget-grid {
+  align-items: start;
+}
+
+.widget-medium {
+  grid-column: 1 / -1;
+}
+
+.widget-subheading {
+  margin: 0 0 1rem;
+}
+
+.widget-lock-heading {
+  margin-top: 2rem;
+}
+
+.widget-note {
+  margin-top: 1.25rem;
+  color: var(--muted);
+}
+
+.widget-figure {
+  max-width: 25rem;
+  margin: 1.25rem 0 0;
+}
+
+.widget-figure-small {
+  max-width: 16rem;
+}
+
+.widget-figure img {
+  width: 100%;
+  border-radius: var(--radius-lg);
+}
+
+.widget-figure figcaption {
+  margin-top: 0.65rem;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
 .trust-panel,
 .upcoming-panel,
 .privacy-panel,
