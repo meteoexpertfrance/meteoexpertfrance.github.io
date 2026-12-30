@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#061426">
+  <meta name="color-scheme" content="dark">
+  <title>Sources and attribution — MétéoClair</title>
+  <meta name="description" content="Weather, air quality, pollen, altitude and place-search sources used by MétéoClair.">
+  <link rel="canonical" href="https://meteoexpertfrance.github.io/sources-en.html">
+  <link rel="alternate" hreflang="fr" href="https://meteoexpertfrance.github.io/sources.html">
+  <link rel="alternate" hreflang="en" href="https://meteoexpertfrance.github.io/sources-en.html">
+  <meta property="og:title" content="Sources and attribution — MétéoClair">
+  <meta property="og:description" content="Weather, air quality, pollen, altitude and place-search sources used by MétéoClair.">
+  <meta property="og:image" content="https://meteoexpertfrance.github.io/assets/social/meteo-clair-social.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Skip to content</a>
+  <header class="site-header">
+    <div class="nav">
+      <a class="brand" href="index.html" aria-label="MétéoClair, home"><img src="assets/app-icon.png" width="1024" height="1024" alt=""><span>MétéoClair</span></a>
+      <nav class="nav-links" aria-label="Main navigation"><a href="index.html#fonctionnalites" hreflang="fr">Features (French)</a><a href="index.html#apercus" hreflang="fr">Previews (French)</a><a href="nouveautes.html" hreflang="fr">Release notes (French)</a><a href="support.html" hreflang="fr">Support (French)</a><a href="confidentialite-en.html">Privacy</a><a href="sources-en.html" aria-current="page">Sources</a><a href="accessibilite.html" hreflang="fr">Accessibility (French)</a></nav>
+      <details class="mobile-menu"><summary aria-label="Open navigation menu">Menu</summary><nav aria-label="Mobile navigation"><a href="index.html" hreflang="fr">Home (French)</a><a href="index.html#fonctionnalites" hreflang="fr">Features (French)</a><a href="index.html#apercus" hreflang="fr">Previews (French)</a><a href="nouveautes.html" hreflang="fr">Release notes (French)</a><a href="support.html" hreflang="fr">Support (French)</a><a href="confidentialite-en.html">Privacy</a><a href="sources-en.html" aria-current="page">Sources</a><a href="accessibilite.html" hreflang="fr">Accessibility (French)</a></nav></details>
+    </div>
+  </header>
+  <main id="contenu">
+    <div class="content">
+      <article>
+        <p class="meta">Technical sources · Updated 30 December 2026</p>
+        <h1>Clear attribution for every source</h1>
+        <p class="lead">MétéoClair combines several sources to make weather information understandable. Unavailable data are never replaced with invented values.</p>
+        <p><a href="sources.html" hreflang="fr" lang="fr">Français</a> · <span lang="en" aria-current="true">English</span></p>
+      </article>
+      <section>
+        <h2>Weather</h2>
+        <p>Current conditions, alerts and forecasts are provided by Apple Weather through WeatherKit. Attribution and the legal link have been verified in the iPhone app and the Sources screen of the Apple Watch app. This verification does not exhaustively cover their display on widgets or complications. <a href="https://developer.apple.com/weatherkit/data-source-attribution/">Apple Weather data sources</a>.</p>
+      </section>
+      <section>
+        <h2>Place search</h2>
+        <p>Search and geocoding use Apple Maps / MapKit.</p>
+      </section>
+      <section>
+        <h2>Air quality</h2>
+        <p>Municipality ATMO index: Atmo France and approved air quality monitoring associations (AASQA), subject to territory and availability. Dataset: <a href="https://www.data.gouv.fr/datasets/indice-de-la-qualite-de-lair-quotidien-par-commune-indice-atmo">daily air quality index by municipality</a>; <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a> licence. The app selects the index for the place and presents it in a readable form.</p>
+      </section>
+      <section>
+        <h2>Pollen</h2>
+        <p>Open-Meteo forecasts from the Copernicus Atmosphere Monitoring Service (CAMS): <a href="https://ads.atmosphere.copernicus.eu/datasets/cams-europe-air-quality-forecasts">CAMS European air quality forecasts</a>; Open-Meteo data licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> (<a href="https://open-meteo.com/en/licence">Open-Meteo licence and attribution</a>). Values are selected, rounded or converted into display categories depending on availability and season. <a href="https://open-meteo.com/en/terms">API service terms</a> are distinct from the data licence: the free API is limited to non-commercial use and subject to provider limits.</p>
+      </section>
+      <section>
+        <h2>Altitude and geographic reference data</h2>
+        <p>Earlier releases before 1.4.5 which used this service could obtain terrain altitude from Open-Meteo. Since 1.4.5 the app does not query that service for altitude. Some versions before 1.4.8 included a catalogue of verified municipality centres.</p>
+        <p>Since 1.4.8, the altitude catalogue is no longer supplied. My location uses a reliable device measurement where available. No terrain altitude is displayed for fixed cities and no extra elevation request is sent. See the <a href="confidentialite-en.html#version-1411">privacy policy</a>.</p>
+        <p>Administrative reference data (municipality identification): IGN, ADMIN EXPRESS COG 2026, Open Licence 2.0. This reference dataset is not a terrain-altitude source.</p>
+      </section>
+      <section>
+        <h2>Limitations</h2>
+        <p>Forecasts and indices are indicative. Data may be delayed, incomplete or unavailable. For safety decisions, consult the appropriate official services.</p>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <div class="footer-copy"><span>© 2026 Clément Lours — MétéoClair</span><span>Independent iOS app.</span></div>
+    <nav class="footer-links" aria-label="Footer links"><a href="support.html" hreflang="fr">Support (French)</a><a href="nouveautes.html" hreflang="fr">Release notes (French)</a><a href="confidentialite-en.html">Privacy</a><a href="sources-en.html">Sources</a><a href="accessibilite.html" hreflang="fr">Accessibility (French)</a><a href="conditions-en.html">Terms</a></nav>
+  </footer>
+</body>
+</html>

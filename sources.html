@@ -8,6 +8,8 @@
   <title>Sources et attributions — MétéoClair</title>
   <meta name="description" content="Sources météo, qualité de l’air, pollen, altitude et recherche de lieux utilisées par MétéoClair.">
   <link rel="canonical" href="https://meteoexpertfrance.github.io/sources.html">
+  <link rel="alternate" hreflang="fr" href="https://meteoexpertfrance.github.io/sources.html">
+  <link rel="alternate" hreflang="en" href="https://meteoexpertfrance.github.io/sources-en.html">
   <meta property="og:title" content="Sources et attributions — MétéoClair">
   <meta property="og:description" content="Des informations clairement attribuées à leurs fournisseurs.">
   <meta property="og:image" content="https://meteoexpertfrance.github.io/assets/social/meteo-clair-social.png">
@@ -29,13 +31,14 @@
   <main id="contenu">
     <div class="content">
       <article>
-        <p class="meta">Sources techniques · Mise à jour le 21 décembre 2026</p>
+        <p class="meta">Sources techniques · Mise à jour le 30 décembre 2026</p>
         <h1>Des informations clairement attribuées</h1>
         <p class="lead">MétéoClair assemble plusieurs sources afin de présenter des informations météo compréhensibles. Une source indisponible n’est jamais remplacée par une valeur inventée.</p>
+        <p><span aria-current="true">Français</span> · <a href="sources-en.html" hreflang="en" lang="en">English</a></p>
       </article>
       <section>
         <h2>Météo</h2>
-        <p>Les conditions actuelles, alertes et prévisions sont fournies par Apple Weather via WeatherKit. L’attribution Apple Weather et son lien légal sont affichés dans l’application lorsque nécessaire.</p>
+        <p>Les conditions actuelles, alertes et prévisions sont fournies par Apple Weather via WeatherKit. L’attribution et le lien légal ont été vérifiés dans l’application iPhone et l’écran « Sources » de l’application Apple Watch. Cette vérification ne couvre pas de façon exhaustive leur affichage sur les widgets ou les complications. <a href="https://developer.apple.com/weatherkit/data-source-attribution/">Sources de données Apple Weather</a>.</p>
       </section>
       <section>
         <h2>Recherche de lieux</h2>
@@ -43,20 +46,21 @@
       </section>
       <section>
         <h2>Qualité de l’air</h2>
-        <p>L’indice ATMO communal provient des données ouvertes officielles d’Atmo France et des Associations agréées de surveillance de la qualité de l’air (AASQA), selon disponibilité.</p>
+        <p>Indice ATMO communal : Atmo France et Associations agréées de surveillance de la qualité de l’air (AASQA), selon territoire et disponibilité. Jeu de données : <a href="https://www.data.gouv.fr/datasets/indice-de-la-qualite-de-lair-quotidien-par-commune-indice-atmo">indice de la qualité de l’air quotidien par commune</a> ; licence <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a>. L’application sélectionne l’indice du lieu et le présente sous une forme lisible.</p>
       </section>
       <section>
         <h2>Pollen</h2>
-        <p>Les prévisions de pollen utilisent Open-Meteo et les données CAMS associées, selon disponibilité et saison.</p>
+        <p>Prévisions Open-Meteo, issues du service Copernicus Atmosphere Monitoring Service (CAMS) : <a href="https://ads.atmosphere.copernicus.eu/datasets/cams-europe-air-quality-forecasts">CAMS – prévisions européennes de qualité de l’air</a>, données Open-Meteo sous <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> (<a href="https://open-meteo.com/en/licence">licence et attribution Open-Meteo</a>). Les valeurs sont sélectionnées, arrondies ou converties en catégories pour leur présentation, selon disponibilité et saison. Les <a href="https://open-meteo.com/en/terms">conditions d’utilisation du service API</a> sont distinctes de la licence des données : l’API gratuite est limitée à un usage non commercial et soumise aux limites du fournisseur.</p>
       </section>
       <section>
-        <h2>Altitude</h2>
-        <p>Dans les versions antérieures à la 1.4.5 qui utilisaient ce service, l’altitude du terrain pouvait être obtenue via Open-Meteo. À partir de la 1.4.5, l’application n’interroge plus ce service pour l’altitude. Certaines versions antérieures à la 1.4.8 intégraient un catalogue de centres de communes vérifiés.</p>
-        <p>Pour la version 1.4.8, le catalogue n’est plus fourni. En mode « Ma position », l’altitude provient d’une mesure fiable de l’appareil, lorsqu’elle est disponible. Aucune requête supplémentaire n’est envoyée à un service d’altitude. Voir la <a href="confidentialite.html#version-148">politique de confidentialité de la version 1.4.8</a>.</p>
+        <h2>Altitude et référentiels géographiques</h2>
+        <p>Dans les versions antérieures à la 1.4.5 qui utilisaient ce service, l’altitude du terrain pouvait être obtenue via Open-Meteo. Depuis la 1.4.5, l’application n’interroge plus ce service pour l’altitude. Certaines versions antérieures à la 1.4.8 intégraient un catalogue de centres de communes vérifiés.</p>
+        <p>Depuis la 1.4.8, le catalogue d’altitudes n’est plus fourni. En mode « Ma position », l’altitude provient d’une mesure fiable de l’appareil lorsqu’elle est disponible. Aucune altitude terrain n’est affichée pour une ville fixe et aucune requête supplémentaire n’est envoyée à un service d’altitude. Voir la <a href="confidentialite.html#version-1411">politique de confidentialité</a>.</p>
+        <p>Référentiel administratif (identification des communes) : IGN, ADMIN EXPRESS COG 2026, Licence Ouverte 2.0. Ce référentiel n’est pas une source d’altitude terrain.</p>
       </section>
       <section>
         <h2>Limites</h2>
-        <p class="notice">Les prévisions et indices sont indicatifs. Les données peuvent être retardées, partielles ou indisponibles. Pour toute décision de sécurité, consultez les services officiels compétents.</p>
+        <p>Les prévisions et indices sont indicatifs. Les données peuvent être retardées, partielles ou indisponibles. Pour toute décision de sécurité, consultez les services officiels compétents.</p>
       </section>
     </div>
   </main>

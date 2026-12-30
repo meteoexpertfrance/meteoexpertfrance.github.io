@@ -8,6 +8,8 @@
   <title>Confidentialité — MétéoClair</title>
   <meta name="description" content="Politique de confidentialité de MétéoClair : localisation facultative, stockage local, aucun compte ni publicité.">
   <link rel="canonical" href="https://meteoexpertfrance.github.io/confidentialite.html">
+  <link rel="alternate" hreflang="fr" href="https://meteoexpertfrance.github.io/confidentialite.html">
+  <link rel="alternate" hreflang="en" href="https://meteoexpertfrance.github.io/confidentialite-en.html">
   <meta property="og:title" content="Confidentialité — MétéoClair">
   <meta property="og:description" content="Découvrez comment MétéoClair utilise et protège vos données.">
   <meta property="og:image" content="https://meteoexpertfrance.github.io/assets/social/meteo-clair-social.png">
@@ -29,10 +31,11 @@
   <main id="contenu">
     <div class="content">
       <article>
-        <p class="meta">Politique de confidentialité · Mise à jour le 21 décembre 2026</p>
+        <p class="meta">Politique de confidentialité · Mise à jour le 30 décembre 2026</p>
         <h1>Comment MétéoClair utilise et protège vos données</h1>
+        <p><span aria-current="true">Français</span> · <a href="confidentialite-en.html" hreflang="en" lang="en">English</a></p>
         <p class="lead">MétéoClair ne demande pas de compte et n’intègre ni publicité, ni mesure d’audience tierce, ni suivi inter-apps.</p>
-        <p>Les règles communes et les pratiques documentées pour les versions antérieures figurent ci-dessous. Consultez la <a href="#version-148">section 1.4.8</a> pour le suivi facultatif de position, l’altitude et les widgets de cette version. La <a href="#version-145">section 1.4.5</a> conserve les précisions historiques applicables à cette version.</p>
+        <p>Les règles communes et les pratiques documentées pour les versions antérieures figurent ci-dessous. Consultez les <a href="#version-1411">précisions sur la version 1.4.11</a> pour le fonctionnement actuel et la <a href="#version-148">section 1.4.8</a> pour le suivi facultatif de position, l’altitude et les widgets de cette version. La <a href="#version-145">section 1.4.5</a> conserve les précisions historiques applicables à cette version.</p>
       </article>
       <section>
         <h2>Responsable du traitement</h2>
@@ -73,6 +76,10 @@
         <p>Ces services appliquent leurs propres politiques de confidentialité et d’hébergement : <a href="https://www.apple.com/fr/legal/privacy/fr-ww/">Apple</a>, <a href="https://open-meteo.com/en/terms">Open-Meteo</a> et <a href="https://www.atmo-france.org/article/politique-de-confidentialite">Atmo France</a>. Les informations disponibles ne permettent pas de décrire de manière exhaustive tous les transferts internationaux éventuellement réalisés par ces fournisseurs.</p>
       </section>
       <section>
+        <h2>Hébergement du site web</h2>
+        <p>Le site officiel est distinct de l’application et est hébergé par GitHub, Inc. via GitHub Pages. Lors d’une visite du site, GitHub enregistre l’adresse IP du visiteur pour des raisons de sécurité, même en l’absence de compte connecté. Voir la <a href="https://docs.github.com/fr/pages/getting-started-with-github-pages/what-is-github-pages">documentation GitHub Pages</a> et la <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">politique de confidentialité de GitHub</a>. GitHub ne précise pas de durée fixe de conservation de ces journaux dans sa documentation GitHub Pages.</p>
+      </section>
+      <section>
         <h2>Stockage local</h2>
         <p>Les préférences et favoris restent sur vos appareils jusqu’à leur modification, leur effacement ou la désinstallation. Ils peuvent être inclus dans les mécanismes de sauvegarde système d’Apple.</p>
         <p>Les caches recréables sont exclus des sauvegardes. Pour les versions antérieures documentées, les durées de référence sont de sept jours pour la météo et l’historique, 48 heures pour l’indice ATMO, 24 heures pour le pollen et 30 jours pour l’altitude terrain, lorsque ce cache s’applique. Les précisions de la section 1.4.5 s’appliquent à cette version.</p>
@@ -82,7 +89,16 @@
         <h2>Apple Watch, widgets et complications</h2>
         <p>Lorsque le mode de lieu automatique est utilisé sur l’Apple Watch, celle-ci peut obtenir ponctuellement une position et la transmettre à l’iPhone par WatchConnectivity. Dans l’ancienne version 1.4.4, la montre utilise les données météo transmises par l’iPhone. Voir la section 1.4.5 pour l’actualisation indépendante.</p>
         <p>Dans la version antérieure 1.2.4 (88), le dernier échantillon de localisation Watch est enregistré localement ; il est utilisé pendant une fenêtre de 15 minutes mais peut rester présent jusqu’à son remplacement, l’effacement des données ou la désinstallation.</p>
-        <p>Les widgets, l’Apple Watch et les complications lisent un aperçu météo partagé localement entre vos appareils. Dans la 1.4.5, l’app Watch peut aussi interroger directement WeatherKit ; les complications continuent de lire les données enregistrées localement.</p>
+        <p>Dans les versions antérieures documentées, les widgets, l’Apple Watch et les complications lisent un aperçu météo partagé localement. Dans la 1.4.5, l’app Watch peut aussi interroger directement WeatherKit ; les complications continuent de lire les données enregistrées localement.</p>
+      </section>
+      <section id="version-1411">
+        <h2>Précisions pour la version 1.4.11</h2>
+        <p>Cette section précise le fonctionnement de la 1.4.11. Les sections antérieures sont conservées à titre historique.</p>
+        <p><strong>Lieu et altitude.</strong> Le suivi « Ma position » reste facultatif, y compris si l’autorisation iOS « Toujours » est choisie explicitement. Choisir une ville fixe ou désactiver le suivi l’arrête. L’altitude est affichée uniquement en mode « Ma position » si une mesure exploitable de l’appareil est disponible ; aucun relevé terrain ni cache d’altitude n’est utilisé pour une ville fixe.</p>
+        <p><strong>Actualisation des widgets iPhone.</strong> L’extension de widgets peut désormais contacter directement Apple WeatherKit pour le lieu déjà sélectionné et autorisé. Elle utilise les données de sélection existantes et ne déclenche pas d’acquisition GPS supplémentaire ni de demande d’autorisation de localisation. L’actualisation dépend des possibilités d’exécution accordées par iOS, de la connexion et de la disponibilité de WeatherKit ; elle n’est pas garantie à intervalle fixe. Les données enregistrées peuvent servir de repli, sous réserve de validité et de fraîcheur.</p>
+        <p><strong>Apple Watch.</strong> La montre conserve la synchronisation du lieu avec l’iPhone et ses possibilités d’actualisation météo via sa propre connexion. Les complications utilisent les données enregistrées autorisées pour le lieu, lorsque celles-ci sont disponibles. La 1.4.11 n’ajoute pas de fournisseur ni d’acquisition de localisation sur la montre.</p>
+        <p><strong>Services externes.</strong> Apple WeatherKit et MapKit reçoivent, lorsque nécessaire, les coordonnées du lieu demandé. Pour le pollen, Open-Meteo/CAMS reçoit des coordonnées arrondies à 0,1° pour tout lieu. Pour l’indice ATMO, Atmo France/AASQA reçoit un code de commune vérifié lorsqu’il existe ou une zone approximative autour de la grille de 0,1°. Aucun identifiant utilisateur n’est ajouté aux requêtes de pollen. Les fournisseurs peuvent recevoir l’adresse IP et conserver leurs propres journaux techniques ; voir les précisions ci-dessus.</p>
+        <p><strong>Conservation locale.</strong> Les caches météo et historique ont une durée maximale de référence de sept jours, ATMO de 48 heures et pollen de 24 heures ; ils sont exclus des sauvegardes système. La fraîcheur requise pour l’affichage peut être plus courte. Le nettoyage des fichiers a lieu selon les opérations de l’application et ces durées ne garantissent pas la suppression instantanée du fichier ou des journaux externes. Préférences et favoris peuvent être sauvegardés par le système Apple. Les droits, autorisations, l’effacement local et ses limites restent décrits dans les rubriques ci-dessous.</p>
       </section>
       <section id="version-145">
         <h2>Ce qui change dans la version 1.4.5</h2>
@@ -112,9 +128,9 @@
       </section>
       <section>
         <h2>Vos droits</h2>
-        <p>Selon les conditions prévues par le RGPD, vous pouvez demander l’accès, la rectification, l’effacement ou la limitation du traitement de vos données, vous opposer à certains traitements et exercer votre droit à la portabilité lorsqu’il est applicable.</p>
+        <p>Selon les conditions prévues par le RGPD, vous pouvez demander l’accès, la rectification, l’effacement ou la limitation du traitement de vos données, vous opposer à certains traitements, retirer votre consentement et exercer votre droit à la portabilité lorsqu’il est applicable.</p>
         <p>Pour exercer vos droits concernant les traitements relevant de MétéoClair, écrivez à <a href="mailto:support@meteoexpertfrance.fr">support@meteoexpertfrance.fr</a>. Vous pouvez également introduire une réclamation auprès de la <a href="https://www.cnil.fr/">CNIL</a>.</p>
-        <p>Pour les informations détenues indépendamment par Apple, Open-Meteo ou Atmo France, les politiques et procédures du fournisseur concerné peuvent également s’appliquer. MétéoClair ne peut pas effacer directement les données détenues par ces services.</p>
+        <p>Pour les informations détenues indépendamment par Apple, Open-Meteo, Atmo France ou GitHub (hébergement du site), les politiques et procédures du fournisseur concerné peuvent également s’appliquer. MétéoClair ne peut pas effacer directement les données détenues par ces services.</p>
       </section>
       <section>
         <h2>Vos choix et effacement</h2>
